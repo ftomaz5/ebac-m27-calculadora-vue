@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora com VueJS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app" class="calculadora">
+        <h1 class="calculadora__titulo">Calculadora</h1>
+
+        <div class="calculadora__campos">
+            <input class="calculadora__input" type="number" v-model.number="numero1" placeholder="Primeiro número">
+
+            <select class="calculadora__select" v-model="operacao">
+                <option value="soma">+ Soma</option>
+                <option value="subtracao">- Subtração</option>
+                <option value="multiplicacao">x Multiplicação</option>
+                <option value="divisao">÷ Divisão</option>
+            </select>
+
+            <input class="calculadora__input" type="number" v-model.number="numero2" placeholder="Segundo número">
+        </div>
+
+        <p class="calculadora__resultado">
+            Resultado: <strong>{{ resultado }}</strong>
+        </p>
+    </div>
+
+    <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
